@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio Book</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1 class="brand">Your Name</h1>
+      <nav>
+        <button id="prevBtn" aria-label="Previous page">‹ Prev</button>
+        <span id="pageIndicator" aria-live="polite">—</span>
+        <button id="nextBtn" aria-label="Next page">Next ›</button>
+        <a class="download" id="downloadLink" href="assets/pages/Portfolio.pdf" target="_blank" rel="noopener">Download PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div id="viewer" class="viewer" role="region" aria-label="Portfolio pages">
+      <div id="loader" class="loader">Loading…</div>
+      <div id="pageWrap" class="page-wrap" aria-hidden="true">
+        <!-- img inserted by script.js -->
+      </div>
+      <div id="msg" class="msg" hidden></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© <span id="year"></span> Your Name</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
